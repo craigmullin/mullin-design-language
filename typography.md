@@ -25,7 +25,7 @@ Fallback:
 font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
 ```
 
-### Serif — Fraunces
+### Serif — Playfair Display
 
 Use for:
 
@@ -37,7 +37,7 @@ Use for:
 Fallback:
 
 ```css
-font-family: "Fraunces", Georgia, serif;
+font-family: "Playfair Display", Georgia, serif;
 ```
 
 The serif is a voice, not a costume. Do not use it for every heading.
@@ -125,7 +125,7 @@ For alpha 0.1, Google Fonts is acceptable. Load only the weights used.
 Suggested families:
 
 - Inter: 400, 500, 600
-- Fraunces: 400, 500, 600
+- Playfair Display: 400, 500, 600
 - IBM Plex Mono: 400, 500
 
 Use `font-display: swap`.

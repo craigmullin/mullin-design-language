@@ -8,7 +8,7 @@ copy, and data remain product-specific.
 
 ## Required foundation
 
-- Fraunces for headings and Inter for interface text.
+- Playfair Display for headings and Inter for interface text.
 - Desktop navigation uses a left sidebar; mobile navigation uses a bottom bar.
 - Motion lasts 150–200ms with ease-out timing and explains state change rather
   than decorating it.
