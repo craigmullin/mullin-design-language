@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-08-04
 
-CMDC, Ledger, Chat, Stat, Budget, and Design share tokens, typography,
+CMDC, Ledger, SpikeChat, SpikeStat, Budget, and Design share tokens, typography,
 navigation patterns, motion, cards, forms, and icon style. Their color, imagery,
 copy, and data remain product-specific.
 

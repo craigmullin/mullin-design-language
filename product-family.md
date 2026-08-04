@@ -10,8 +10,8 @@ control plane and is not a public product or site.
 | Project | Product mark | Accent |
 |---|---|---|
 | Ledger | M.L | Ledger Green |
-| Chat | M.C | Chat Blue |
-| Stat | M.S | Stat Purple |
+| SpikeChat | M.C | SpikeChat Blue |
+| SpikeStat | M.S | SpikeStat Purple |
 | Budget | M.B | Budget Teal |
 | Design | M.D | Design Oxblood |
 

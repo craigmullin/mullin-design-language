@@ -6,5 +6,5 @@
 - Lifecycle: active source guidance; not a runtime package
 - Production URL: none
 - Hosting: none
-- Consumers: CMDC, Chat, Ledger, Stat, and eventually Budget
+- Consumers: CMDC, SpikeChat, Ledger, SpikeStat, and eventually Budget
 - Exception: Wonky Zipper remains independent

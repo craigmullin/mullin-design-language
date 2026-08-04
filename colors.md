@@ -24,7 +24,7 @@ The default experience is warm and editorial: dark ink on soft paper, with orang
 ## Product accents
 
 The maker-mark period remains orange in every product. Each product letter has
-a distinct named accent: Ledger Green, Chat Blue, Stat Purple, Budget Teal, and
+a distinct named accent: Ledger Green, SpikeChat Blue, SpikeStat Purple, Budget Teal, and
 Design Oxblood. Exact accessible hex values are not yet approved;
 implementations must not invent canonical values before contrast testing and
 approval.
