@@ -1,8 +1,9 @@
-# Mullin Design Language
+# Design principles
 
 ## Principles
 
-These principles are the foundation of every project created under the Mullin Design Language.
+These principles are the foundation of every shared-system product managed by
+HQ. Wonky Zipper is an explicit independent-brand exception.
 
 Whenever two design decisions compete, these principles take precedence over aesthetics, novelty, or convenience.
 

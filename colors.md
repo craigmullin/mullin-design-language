@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The Mullin palette should feel intelligent, tactile, restrained, and unexpectedly alive. It should not look like a generic developer portfolio, a luxury-brand imitation, or a rainbow design system.
+The shared palette should feel intelligent, tactile, restrained, and unexpectedly alive. It should not look like a generic developer portfolio, a luxury-brand imitation, or a rainbow design system.
 
 The default experience is warm and editorial: dark ink on soft paper, with orange used as a single, precise accent.
 
@@ -20,6 +20,14 @@ The default experience is warm and editorial: dark ink on soft paper, with orang
 | `field` | `#DCE6DF` | Quiet alternate field or project surface |
 | `night` | `#101820` | Optional dark section background |
 | `white` | `#FFFFFF` | Text on dark or signal surfaces |
+
+## Product accents
+
+The maker-mark period remains orange in every product. Each product letter has
+a distinct named accent: Ledger Green, Chat Blue, Stat Purple, Budget Teal, and
+Design Oxblood. Exact accessible hex values are not yet approved;
+implementations must not invent canonical values before contrast testing and
+approval.
 
 ## Usage ratios
 
